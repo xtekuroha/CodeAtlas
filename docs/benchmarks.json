@@ -1,0 +1,207 @@
+{
+    "date": "2026-12-10T22:36:55.269Z",
+    "platform": "win32 10.0.26300 x64",
+    "cpu": "AMD Ryzen 7 9700X 8-Core Processor             ",
+    "logicalProcessors": 16,
+    "ramGiB": 31.1,
+    "node": "v24.22.1",
+    "browser": "158.0.4370.61",
+    "channel": "msedge",
+    "viewport": "1440x900",
+    "samplesPerProject": 3,
+    "method": "One pinned ZIP download per repository. Three fresh browser contexts per archive, service workers disabled. Median per phase in milliseconds. Heap not measured.",
+    "projects": [
+        {
+            "repository": "pallets/itsdangerous",
+            "commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+            "archiveBytes": 107048,
+            "downloadMs": 566.37,
+            "files": 48,
+            "records": 120,
+            "mapNodes": 6,
+            "medians": {
+                "loadMs": 25.2,
+                "parseMs": 69.6,
+                "resolveMs": 1.4,
+                "graphMs": 0.5,
+                "layoutMs": 150.3
+            },
+            "runs": [
+                {
+                    "loadMs": 41.70000001788139,
+                    "parseMs": 164.5,
+                    "resolveMs": 1.4000000059604645,
+                    "graphMs": 0.5,
+                    "files": 48,
+                    "records": 120,
+                    "layoutMs": 187.5,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 25.200000017881393,
+                    "parseMs": 65.2000000178814,
+                    "resolveMs": 1.5,
+                    "graphMs": 0.5,
+                    "files": 48,
+                    "records": 120,
+                    "layoutMs": 150.3,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 23.5,
+                    "parseMs": 69.59999999403954,
+                    "resolveMs": 1.300000011920929,
+                    "graphMs": 0.5999999940395355,
+                    "files": 48,
+                    "records": 120,
+                    "layoutMs": 119.5,
+                    "mapNodes": 6
+                }
+            ]
+        },
+        {
+            "repository": "go-chi/chi",
+            "commit": "7a71d40988a63728d8a700c0667325ed29fd3933",
+            "archiveBytes": 185987,
+            "downloadMs": 614.76,
+            "files": 111,
+            "records": 399,
+            "mapNodes": 6,
+            "medians": {
+                "loadMs": 22.8,
+                "parseMs": 135.9,
+                "resolveMs": 1.3,
+                "graphMs": 0.6,
+                "layoutMs": 142.2
+            },
+            "runs": [
+                {
+                    "loadMs": 23.5,
+                    "parseMs": 135.90000000596046,
+                    "resolveMs": 1.2999999821186066,
+                    "graphMs": 0.6000000238418579,
+                    "files": 111,
+                    "records": 399,
+                    "layoutMs": 136.3,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 22.80000001192093,
+                    "parseMs": 187,
+                    "resolveMs": 2,
+                    "graphMs": 0.9000000059604645,
+                    "files": 111,
+                    "records": 399,
+                    "layoutMs": 187.8,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 19.400000005960464,
+                    "parseMs": 114.89999997615814,
+                    "resolveMs": 1.100000023841858,
+                    "graphMs": 0.5,
+                    "files": 111,
+                    "records": 399,
+                    "layoutMs": 142.2,
+                    "mapNodes": 6
+                }
+            ]
+        },
+        {
+            "repository": "benhoyt/inih",
+            "commit": "79471727c425cd8007d6e45133bf7d60b168f020",
+            "archiveBytes": 50756,
+            "downloadMs": 520.81,
+            "files": 59,
+            "records": 60,
+            "mapNodes": 6,
+            "medians": {
+                "loadMs": 22.2,
+                "parseMs": 146.5,
+                "resolveMs": 0.8,
+                "graphMs": 1.4,
+                "layoutMs": 151.6
+            },
+            "runs": [
+                {
+                    "loadMs": 22.19999998807907,
+                    "parseMs": 146.5,
+                    "resolveMs": 1.2999999821186066,
+                    "graphMs": 2.0999999940395355,
+                    "files": 59,
+                    "records": 60,
+                    "layoutMs": 151.2,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 29.19999998807907,
+                    "parseMs": 230.39999997615814,
+                    "resolveMs": 0.800000011920929,
+                    "graphMs": 1.4000000059604645,
+                    "files": 59,
+                    "records": 60,
+                    "layoutMs": 201,
+                    "mapNodes": 6
+                },
+                {
+                    "loadMs": 18.69999998807907,
+                    "parseMs": 145,
+                    "resolveMs": 0.7999999821186066,
+                    "graphMs": 0.7000000178813934,
+                    "files": 59,
+                    "records": 60,
+                    "layoutMs": 151.6,
+                    "mapNodes": 6
+                }
+            ]
+        },
+        {
+            "repository": "xtekuroha/HungryPeople",
+            "commit": "ee3479bf4eef410a42b7221317d22d405619018f",
+            "archiveBytes": 8289166,
+            "downloadMs": 885.44,
+            "files": 95,
+            "records": 742,
+            "mapNodes": 5,
+            "medians": {
+                "loadMs": 41,
+                "parseMs": 119.9,
+                "resolveMs": 7,
+                "graphMs": 1.2,
+                "layoutMs": 117.2
+            },
+            "runs": [
+                {
+                    "loadMs": 36.5,
+                    "parseMs": 95.2000000178814,
+                    "resolveMs": 5.5999999940395355,
+                    "graphMs": 1.199999988079071,
+                    "files": 95,
+                    "records": 742,
+                    "layoutMs": 111.5,
+                    "mapNodes": 5
+                },
+                {
+                    "loadMs": 48.79999998211861,
+                    "parseMs": 218.69999998807907,
+                    "resolveMs": 8.400000005960464,
+                    "graphMs": 1.5999999940395355,
+                    "files": 95,
+                    "records": 742,
+                    "layoutMs": 336.7,
+                    "mapNodes": 5
+                },
+                {
+                    "loadMs": 41,
+                    "parseMs": 119.90000000596046,
+                    "resolveMs": 7,
+                    "graphMs": 0.9000000059604645,
+                    "files": 95,
+                    "records": 742,
+                    "layoutMs": 117.2,
+                    "mapNodes": 5
+                }
+            ]
+        }
+    ]
+}
